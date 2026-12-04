@@ -1269,4 +1269,7 @@
   <ItemGroup>
     <ResourceCompile Include="resource.rc" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="xSchedule.manifest" />
+  </ItemGroup>
 </Project>

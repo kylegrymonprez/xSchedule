@@ -1,4 +1,6 @@
 APP_ICON ICON "../include/xschedule.ico"
 MAINICON ICON "../include/xschedule.ico"
 
+// xSchedule.manifest (added by the linker) replaces the default wx manifest
+#define wxUSE_NO_MANIFEST 1
 #include "wx/msw/wx.rc"

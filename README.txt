@@ -8,6 +8,9 @@ Issue Tracker is found here: https://github.com/xLightsSequencer/xSchedule/issue
 
 XSCHEDULE RELEASE NOTES
 ---------------------------------
+2026.08  ??? ??, 2026
+    -bug (kgrymonprez)         Windows: sequences and audio with accented letters in their file names
+                               (e.g. "Bublé") would not load
 2026.07  Nov 30, 2026
     -enh (jbd/dkulp)           Schedules: start and end dates can follow a holiday plus an offset, with a
                                holiday country option
